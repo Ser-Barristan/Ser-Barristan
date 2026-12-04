@@ -66,15 +66,6 @@
 
 ---
 
-## Relevant Coursework
-
-- Medical Imaging and Image Processing
-- Introduction to AI and ML
-- Fundamentals of Sensors
-- Biomedical Signal Processing
-
----
-
 ## Certifications & Courses
 
 - **Deep Learning Specialisation** — Andrew Ng, DeepLearning.AI *(Oct 2025)*
