@@ -68,24 +68,24 @@
 
 ## Certifications & Courses
 
-- **Deep Learning Specialisation** — Andrew Ng, DeepLearning.AI *(Oct 2025)*
-- **Laser and Fiber Optics** — Indian Institute of Science (IISc), via Coursera *(Sep 2025)*
-- **Medical Image Processing** — MathWorks, via Coursera *(Jun 2025)*
-- **Innovate with ANSYS Simulation Tools** — Coursera *(Jun 2025)*
+- **Deep Learning Specialisation** — Andrew Ng, DeepLearning.AI *(Oct 2025)* · [Certificate](https://coursera.org/verify/specialization/B5HB6AUOEP67)
+- **Fundamentals of Sensors** — Indian Institute of Science (IISc), via Coursera *(Sep 2025)* · [Certificate](https://drive.google.com/file/d/1pp33bIfmGpwacWhXOvwiwP609mygmngG/view?usp=sharing)
+- **Medical Image Processing** — MathWorks, via Coursera *(Jun 2025)* · [Certificate](https://drive.google.com/file/d/1tEJ64jQ-9rXt-0AJJJAgzxj7pjULbViq/view?usp=sharing)
+- **Innovate with ANSYS Simulation Tools** — Coursera *(Jun 2025)* · [Certificate](https://drive.google.com/file/d/1seLDm134eOw7riEB8GUR-8HukDD7B5k8/view?usp=sharing)
 
 ---
 
 ## Workshops & Competitions
 
-- **CeNSE Winter School 2025 on Semiconductor Technology** — Centre for Nano Science and Engineering, Indian Institute of Science, Bengaluru *(8–19 Dec 2025)*
-- **GIAN Course: Advances in Wearable Molecular Sensors for Continuous Monitoring and Point-of-Care Diagnostic Applications** — Dept. of Biotechnology and Medical Engineering, NIT Rourkela (GIAN, Ministry of Education) *(16–20 Jun 2025)*
-- **Benchmark Challenge: Process Control of Outdoor Microalgae Raceway Reactors (Team CTRL)** — IFAC World Congress 2026, University of Almería, Busan *(2026)*
+- **CeNSE Winter School 2025 on Semiconductor Technology** — Centre for Nano Science and Engineering, Indian Institute of Science, Bengaluru *(8–19 Dec 2025)* · [Certificate](https://drive.google.com/file/d/19dwzPtcguv_dce6hwAcRaGTA7TwNX5K2/view?usp=sharing)
+- **GIAN Course: Advances in Wearable Molecular Sensors for Continuous Monitoring and Point-of-Care Diagnostic Applications** — Dept. of Biotechnology and Medical Engineering, NIT Rourkela (GIAN, Ministry of Education) *(16–20 Jun 2025)* · [Certificate](https://drive.google.com/file/d/1-2CNQY7Gjz6Bj6c9-8pde0pzEWeVNCIl/view?usp=sharing)
+- **Benchmark Challenge: Process Control of Outdoor Microalgae Raceway Reactors (Team CTRL)** — IFAC World Congress 2026, University of Almería, Busan *(2026)* · [Certificate](https://drive.google.com/file/d/1CGQGQ47Rcr57qf9BZV57Y2Mhu74amcjZ/view?usp=sharing)
 
 ---
 
 ## Volunteering
 
-- **VII BioEngineering Conference (BEC) 2024** — Volunteer, Organizing Team, NIT Rourkela
+- **VII BioEngineering Conference (BEC) 2024** — Volunteer, Organizing Team, NIT Rourkela · [Certificate](https://drive.google.com/file/d/1U2MlQIKLbCkyWR5hlbHJkiQaF9Lhcf_t/view?usp=sharing)
 
 ---
 
